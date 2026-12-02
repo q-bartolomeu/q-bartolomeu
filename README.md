@@ -1,4 +1,4 @@
-### Olá, eu sou a Queren 👋
+### Olá, eu sou a Quéren 👋
 
 Graduada em **Gestão da Segurança e Defesa Cibernética** com foco em **Blue Team, Operações de SOC (Nível 1) e Análise de Incidentes**. Utilizo este espaço para documentar meus laboratórios práticos, regras de detecção e projetos de automação.
 
