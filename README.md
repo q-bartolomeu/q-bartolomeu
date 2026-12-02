@@ -6,7 +6,7 @@ Graduada em **Gestão da Segurança e Defesa Cibernética** com foco em **Blue T
 
 ### 🛡️ Projetos e Laboratórios em Destaque
 
-* **[Homelab SIEM com Wazuh v4.12](#)** *(atualize com o link do seu repo)*
+* **[Homelab SIEM com Wazuh v4.12](#)** *https://github.com/q-bartolomeu/projeto-wazuh-siem*
   Ambiente virtualizado (VMware) integrando **Ubuntu Server** (Wazuh Manager/Indexer) e endpoints **Windows**. Inclui configuração de alertas customizados para ataques de Força Bruta, File Integrity Monitoring (FIM) e detecção de atividades suspeitas em PowerShell.
 * **[Agente de IA para Análise em SOC](#)** *(em desenvolvimento)*
   Projeto voltado à triagem e enriquecimento de alertas de segurança utilizando Python, Linux e Airia AI.
